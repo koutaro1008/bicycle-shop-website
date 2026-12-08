@@ -286,6 +286,34 @@
     <section class="news-area">
       <div class="container">
         <div class="news-list">
+          <article class="news-card" id="rainbow-test-ride-report">
+            <span class="article-label">EVENT REPORT</span>
+            <time class="news-date" datetime="2026-12-08">2026.12.08</time>
+            <h2>電動アシストファットバイク＆特定小型原付 試乗会開催レポート</h2>
+            <p>12月7日に開催した電動アシストファットバイク＆特定小型原付の試乗会に、たくさんの皆さまにご来場いただき、本当にありがとうございました！</p>
+            <figure id="test-ride-video-20261207" class="article-image" hidden style="max-width: 420px; margin: 0 auto 28px;">
+              <video controls playsinline preload="none" style="display: block; width: 100%; height: auto; max-height: 72vh; background: #000;" aria-label="12月7日の試乗会の様子"></video>
+              <figcaption style="padding: 10px 16px; text-align: center;">試乗会当日の様子（約43秒）</figcaption>
+            </figure>
+            <script>
+              (() => {
+                const figure = document.getElementById('test-ride-video-20261207');
+                const video = figure.querySelector('video');
+                const url = 'images/test-ride-20261207.mp4';
+                fetch(url, { method: 'HEAD', cache: 'no-store' })
+                  .then(response => {
+                    if (!response.ok || !/video\/mp4|application\/octet-stream/i.test(response.headers.get('content-type') || '')) return;
+                    video.poster = 'images/test-ride-20261207.jpg';
+                    video.src = url;
+                    figure.hidden = false;
+                  })
+                  .catch(() => {});
+              })();
+            </script>
+            <p>太いタイヤならではの迫力あるデザインと抜群の安定性、実際に乗り比べる楽しさや走り心地をご体感いただけたのではないでしょうか。かっこよさも乗りやすさも妥協したくない方にぴったりの一台ばかりです。</p>
+            <p>試乗会に参加できなかった方も、店頭でのご相談からメンテナンスまで、いつでもお気軽にお声がけください。大阪・十三で皆さまのご来店をお待ちしております。</p>
+          </article>
+
           <article class="news-card" id="rainbow-test-ride">
             <span class="article-label">EVENT</span>
             <time class="news-date" datetime="2026-12-01">2026.12.01</time>
