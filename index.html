@@ -1196,6 +1196,29 @@
       }
     }
 
+    .rainbow-dealer-card {
+      grid-column: 1 / -1;
+      flex-wrap: wrap;
+    }
+
+    .rainbow-dealer-card > img {
+      width: 210px;
+      max-width: 100%;
+      height: auto;
+      flex: 0 1 auto;
+      border-radius: 5px;
+    }
+
+    .rainbow-dealer-card .manufacturer-card-body {
+      flex: 1 1 240px;
+    }
+
+    .product-body > .manufacturer-visit {
+      display: inline-block;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
     /* Access */
     .access-grid {
       display: grid;
@@ -2033,9 +2056,9 @@
           <article class="lineup-card">
             <h3 data-ja="自転車販売" data-en="Bicycle sales">自転車販売</h3>
             <ul class="lineup-list">
-              <li data-ja="特定小型：Panasonic、Acalie、YADEA など" data-en="Specified small mobility: Panasonic, Acalie, YADEA and more">特定小型：Panasonic、Acalie、YADEA など</li>
-              <li data-ja="電動アシスト自転車：パナソニック、ブリヂストン、ヤマハ、アサヒ、ジック" data-en="Electric-assist bicycles: Panasonic, Bridgestone, Yamaha, Asahi and GIC">電動アシスト自転車：パナソニック、ブリヂストン、ヤマハ、アサヒ、ジック</li>
-              <li data-ja="ファミリーサイクル（シティサイクル）：ブリヂストン、アサヒ、丸石、玉越、サカモトテクノ、ウェルビーサイクル、DAHON" data-en="Family and city bicycles: Bridgestone, Asahi, Maruishi, Tamakoshi, Sakamoto Techno, Welby Cycle and DAHON">ファミリーサイクル（シティサイクル）：ブリヂストン、アサヒ、丸石、玉越、サカモトテクノ、ウェルビーサイクル、DAHON</li>
+              <li data-ja="特定小型：Panasonic、Acalie、YADEA、Rainbow Products Japan など" data-en="Specified small mobility: Panasonic, Acalie, YADEA, Rainbow Products Japan and more">特定小型：Panasonic、Acalie、YADEA、Rainbow Products Japan など</li>
+              <li data-ja="電動アシスト自転車：パナソニック、ブリヂストン、ヤマハ、アサヒ、ジック、Rainbow Products Japan" data-en="Electric-assist bicycles: Panasonic, Bridgestone, Yamaha, Asahi, GIC and Rainbow Products Japan">電動アシスト自転車：パナソニック、ブリヂストン、ヤマハ、アサヒ、ジック、Rainbow Products Japan</li>
+              <li data-ja="ファミリーサイクル（シティサイクル）：ブリヂストン、アサヒ、丸石、玉越、サカモトテクノ、ウェルビーサイクル、DAHON、Rainbow Products Japan" data-en="Family and city bicycles: Bridgestone, Asahi, Maruishi, Tamakoshi, Sakamoto Techno, Welby Cycle, DAHON and Rainbow Products Japan">ファミリーサイクル（シティサイクル）：ブリヂストン、アサヒ、丸石、玉越、サカモトテクノ、ウェルビーサイクル、DAHON、Rainbow Products Japan</li>
               <li data-ja="折り畳み自転車・小径車" data-en="Folding bicycles and compact-wheel bicycles">折り畳み自転車・小径車</li>
               <li data-ja="クロスバイク" data-en="Cross bikes">クロスバイク</li>
             </ul>
@@ -2148,6 +2171,44 @@
               <div class="product-placeholder" data-ja="車道モード20km/hに対応し、近距離の移動を快適にすることを重視したモデルです。" data-en="Designed for convenient short-distance travel, with a roadway mode of up to 20 km/h.">
                 車道モード20km/hに対応し、近距離の移動を快適にすることを重視したモデルです。
               </div>
+            </div>
+          </article>
+
+          <article class="product-card" id="product-flextrack">
+            <div class="product-image">
+              <img src="images/product-flextrack.webp" alt="BRONX FLEXTRACK ミッドナイトトレンチ（マットブラック）" loading="lazy" decoding="async">
+            </div>
+            <div class="product-body">
+              <span class="product-category" data-ja="ファットバイク電動アシスト" data-en="Electric-assist fat bike">ファットバイク電動アシスト</span>
+              <h4>BRONX FLEXTRACK</h4>
+              <ul class="product-detail-list">
+                <li data-ja="折りたたみ式の電動アシスト自転車。20×3.0インチの太いタイヤとフロントサスペンションを採用しています。" data-en="Folding electric-assist bicycle with wide 20 × 3.0-inch tyres and front suspension.">折りたたみ式の電動アシスト自転車。20×3.0インチの太いタイヤとフロントサスペンションを採用しています。</li>
+                <li data-ja="後輪駆動350Wモーター、36Vリチウムイオンバッテリー、アルミフレームを採用。車体重量は27kgです。" data-en="Features a 350 W rear-drive motor, a 36 V lithium-ion battery and an aluminum frame. Weight: 27 kg.">後輪駆動350Wモーター、36Vリチウムイオンバッテリー、アルミフレームを採用。車体重量は27kgです。</li>
+                <li data-ja="前後メカニカルディスクブレーキ。型式認定取得済み。" data-en="Front and rear mechanical disc brakes. Japanese type approval obtained.">前後メカニカルディスクブレーキ。型式認定取得済み。</li>
+              </ul>
+              <div class="product-placeholder" data-ja="折りたたんで収納や車載ができ、街乗りからアウトドアまで幅広く活躍します。" data-en="Folds for storage and transport by car, making it useful for everyday rides and outdoor trips.">
+                折りたたんで収納や車載ができ、街乗りからアウトドアまで幅広く活躍します。
+              </div>
+              <a class="manufacturer-visit" href="https://www.rainbow-bike.com/flextrack.html" target="_blank" rel="noopener noreferrer" data-ja="メーカー公式サイトへ" data-en="Official product website" data-ga-event="manufacturer_site_click" data-ga-label="product-flextrack">メーカー公式サイトへ</a>
+            </div>
+          </article>
+
+          <article class="product-card" id="product-melrose">
+            <div class="product-image">
+              <img src="images/product-melrose.webp" alt="HUDSON RIVER MELROSE スモーク" loading="lazy" decoding="async">
+            </div>
+            <div class="product-body">
+              <span class="product-category" data-ja="特定小型原動機付自転車" data-en="Specified small motorized bicycle">特定小型原動機付自転車</span>
+              <h4>HUDSON RIVER MELROSE</h4>
+              <ul class="product-detail-list">
+                <li data-ja="ペダルをこがずに走行できる着座式モデル。低重心のアルミフレームとフラットステップを採用しています。" data-en="Seated model operated without pedaling, with a low-center-of-gravity aluminum frame and a flat footboard.">ペダルをこがずに走行できる着座式モデル。低重心のアルミフレームとフラットステップを採用しています。</li>
+                <li data-ja="後輪駆動350Wモーター、36V・10.35Ahリチウムイオンバッテリーを搭載。1充電で30km以上の走行が目安です（メーカー公表値）。" data-en="350 W rear-drive motor and 36 V, 10.35 Ah lithium-ion battery. Range is 30 km or more per charge (manufacturer figure).">後輪駆動350Wモーター、36V・10.35Ahリチウムイオンバッテリーを搭載。1充電で30km以上の走行が目安です（メーカー公表値）。</li>
+                <li data-ja="16×2.0インチタイヤ、車体重量約22kg。車体サイズは全長1,490mm×全幅590mmです。" data-en="16 × 2.0-inch tyres, weight approximately 22 kg, dimensions 1,490 mm long × 590 mm wide.">16×2.0インチタイヤ、車体重量約22kg。車体サイズは全長1,490mm×全幅590mmです。</li>
+              </ul>
+              <div class="product-placeholder" data-ja="16歳以上は免許不要。公道走行にはナンバープレートと自賠責保険が必要です。歩道走行は条件があります。" data-en="No driving licence is required for riders aged 16 and older. A number plate and compulsory liability insurance are required on public roads; pavement riding is subject to conditions.">
+                16歳以上は免許不要。公道走行にはナンバープレートと自賠責保険が必要です。歩道走行は条件があります。
+              </div>
+              <a class="manufacturer-visit" href="https://www.rainbow-bike.com/Hudson_River_Melrose.html" target="_blank" rel="noopener noreferrer" data-ja="メーカー公式サイトへ" data-en="Official product website" data-ga-event="manufacturer_site_click" data-ga-label="product-melrose">メーカー公式サイトへ</a>
             </div>
           </article>
         </div>
@@ -2410,6 +2471,14 @@
             <div class="manufacturer-card-body">
               <span class="manufacturer-name" data-ja="ジック" data-en="GIC">ジック</span>
               <span class="manufacturer-subtitle">GIC BIKE COLLECTION</span>
+              <span class="manufacturer-visit" data-ja="公式サイトへ" data-en="Official website">公式サイトへ</span>
+            </div>
+          </a>
+          <a class="manufacturer-card rainbow-dealer-card" href="https://www.rainbow-bike.com/" target="_blank" rel="noopener noreferrer" aria-label="Rainbow Products Japan 公式サイト（新しいタブで開きます）" data-ga-event="manufacturer_site_click" data-ga-label="www.rainbow-bike.com">
+            <img src="images/rainbow-dealer-banner.webp" alt="Rainbow Beach Cruisers" width="215" height="67" loading="lazy" decoding="async">
+            <div class="manufacturer-card-body">
+              <span class="manufacturer-name">Rainbow Products Japan</span>
+              <span class="manufacturer-subtitle" data-ja="取扱店" data-en="Dealer">取扱店</span>
               <span class="manufacturer-visit" data-ja="公式サイトへ" data-en="Official website">公式サイトへ</span>
             </div>
           </a>
